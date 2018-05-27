@@ -22,6 +22,10 @@ Truncate everything after the decimal point in `x`.
 
 # Branching Operations
 
+## random()
+
+Get a random number between `0` and `1`
+
 ## min(x, y)
 
 Results in whichever parameter is closer to `-Inf`.
